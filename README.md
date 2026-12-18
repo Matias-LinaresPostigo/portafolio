@@ -17,7 +17,7 @@ Luego entra a `http://localhost:8000`.
 1. Crea el repositorio `portafolio` en la cuenta `Matias-LinaresPostigo`.
 2. Sube estos archivos a la rama principal.
 3. En **Settings → Pages**, elige **Deploy from a branch**, rama `main` / `/root`.
-4. La URL será `https://matias-linarespostigo.github.io/portafolio/`.
+4. La URL es `https://matias-linarespostigo.github.io/portafolio/` (ya configurada en **Settings → Pages**, rama `main` / `/root`).
 
 ## Estructura
 
