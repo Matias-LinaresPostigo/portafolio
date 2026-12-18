@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Matias Santiago Linares Postigo, desarrollador web. Proyectos, perfil y forma de contacto.">
+  <meta name="theme-color" content="#0b0b0e">
+  <title>Matias Linares Postigo — Desarrollador web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Volver al inicio">
+        <span class="brand-mark" aria-hidden="true">ML</span>
+        <span class="brand-name">Matias<span class="accent">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="menu">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Desarrollador web</p>
+          <h1>Matias Santiago<br><span>Linares Postigo</span></h1>
+          <p class="hero-role">Desarrollo aplicaciones web claras, funcionales y fáciles de mantener.</p>
+          <p class="hero-lede">Me interesa convertir procesos manuales en herramientas simples y verificables. Mi proyecto de grado es un sistema real para administrar clientes y membresías de un gimnasio.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-secondary" href="https://github.com/Matias-LinaresPostigo" target="_blank" rel="noopener noreferrer">Mi GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="window">
+            <div class="window-bar">
+              <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+              <span class="window-title">membership.php</span>
+            </div>
+            <pre><code><span class="c-key">class</span> <span class="c-type">Membership</span> {
+  <span class="c-key">public function</span> <span class="c-fn">estaVigente</span>(): <span class="c-type">bool</span>
+  {
+    <span class="c-key">return</span> $this-&gt;inicio-&gt;<span class="c-fn">lte</span>($hoy)
+      &amp;&amp; $this-&gt;fin-&gt;<span class="c-fn">gte</span>($hoy);
+  }
+}</code></pre>
+          </div>
+          <div class="visual-caption">Vigencia calculada por fechas · sin estado redundante</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-mi">
+      <div class="container two-columns">
+        <div class="reveal">
+          <p class="section-label">01 / Perfil</p>
+          <h2>Sobre mí</h2>
+          <p>Soy desarrollador web enfocado en PHP y Laravel. Disfruto diseñar soluciones que se pueden explicar, probar y mantener: separo responsabilidades, documento las decisiones y verifico cada cambio con pruebas automatizadas.</p>
+          <p>Durante el proyecto de grado trabajé con una arquitectura en tres capas, autorización por roles y una cadena de calidad con Pint, PHPStan y Pest. Ese proceso es el que intento repetir en todo lo que construyo.</p>
+        </div>
+
+        <div class="skills reveal" aria-label="Tecnologías que uso">
+          <p class="section-label">Stack habitual</p>
+          <ul class="chips">
+            <li>PHP 8.4</li>
+            <li>Laravel 13</li>
+            <li>Livewire 4</li>
+            <li>Flux UI</li>
+            <li>SQLite / MySQL</li>
+            <li>Tailwind CSS</li>
+            <li>Pest</li>
+            <li>PHPStan</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="proyectos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-label">02 / Trabajos</p>
+            <h2>Proyectos</h2>
+          </div>
+          <p class="section-note">Una selección de lo que he construido.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project-card featured reveal">
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge">Proyecto de grado</span>
+                <span class="year">2026</span>
+              </div>
+              <h3>Gimnasio Sansón</h3>
+              <p>Sistema web para administrar clientes, planes y membresías. Calcula la vigencia por fechas, alerta los vencimientos próximos y genera reportes para el área administrativa.</p>
+              <p>Incluye dos roles (administrador y recepcionista), recuperación de contraseña por correo, corrección de membresías registradas por error y control de solapamientos.</p>
+              <ul class="tags">
+                <li>Laravel 13</li><li>Livewire 4</li><li>Flux</li><li>PHP 8.4</li><li>SQLite</li><li>Pest</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://github.com/Matias-LinaresPostigo/gimnasio-sanson" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="project-art" aria-hidden="true">
+              <div class="stat"><span class="stat-label">Clientes</span><strong>22</strong></div>
+              <div class="stat"><span class="stat-label">Planes</span><strong>3</strong></div>
+              <div class="stat"><span class="stat-label">Pruebas</span><strong>102</strong></div>
+            </div>
+          </article>
+
+          <!-- Completar con la dirección que envíe el usuario para este proyecto. -->
+          <article class="project-card reveal" data-pendiente="true">
+            <div class="project-meta">
+              <span class="badge badge-muted">Proyecto</span>
+              <span class="year">—</span>
+            </div>
+            <h3>Discoteca</h3>
+            <p>Sistema para la gestión de una discoteca.</p>
+            <ul class="tags">
+              <li>Detalles pendientes</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-secondary btn-sm" href="#contacto">Pedir detalles <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container contact-grid reveal">
+        <div>
+          <p class="section-label">03 / Contacto</p>
+          <h2>Hablemos</h2>
+          <p>Si quieres ver el código, proponerme un proyecto o dejarme un comentario, escríbeme desde GitHub. Es el medio que tengo publicado.</p>
+        </div>
+        <div class="contact-card">
+          <p class="contact-label">GitHub</p>
+          <a class="contact-link" href="https://github.com/Matias-LinaresPostigo" target="_blank" rel="noopener noreferrer">@Matias-LinaresPostigo <span aria-hidden="true">↗</span></a>
+          <p class="contact-hint">Puedes abrir un <em>issue</em> en el repositorio del gimnasio para dejarme un mensaje.</p>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/Matias-LinaresPostigo/gimnasio-sanson/issues/new" target="_blank" rel="noopener noreferrer">Abrir un issue <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Matias Santiago Linares Postigo</span>
+      <span>Hecho con HTML, CSS y JavaScript.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
